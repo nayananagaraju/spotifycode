@@ -1,0 +1,26 @@
+00:00:07.340156 VirtualBox GUI VM Selector Window 7.1.6 r167084 win.amd64 (Jan 21 2025 14:13:52) release log
+00:00:07.340158 Log opened 2025-10-30T05:26:16.590064400Z
+00:00:07.340158 Build Type: release
+00:00:07.340161 OS Product: Windows 11
+00:00:07.340161 OS Release: 10.0.26200
+00:00:07.340162 OS Service Pack: 
+00:00:07.349344 DMI Product Name: 10SRS40N00
+00:00:07.352943 DMI Product Version: ThinkCentre M720t
+00:00:07.352949 Firmware type: UEFI
+00:00:07.353257 Secure Boot: Disabled
+00:00:07.353262 Host RAM: 8059MB (7.8GB) total, 5082MB (4.9GB) available
+00:00:07.353266 Executable: C:\Program Files\Oracle\VirtualBox\VirtualBox.exe
+00:00:07.353266 Process ID: 5448
+00:00:07.353266 Package type: WINDOWS_64BITS_GENERIC
+00:00:07.353267 Windows Features:
+00:00:07.353267   Core Isolation (Memory Integrity): Not supported
+00:00:07.353373 Qt version: 6.5.3
+00:00:07.353867 GUI: UIMediumEnumerator: Initial medium-enumeration finished!
+00:00:08.091816 GUI: UIMediumEnumerator: Medium-enumeration started...
+00:00:11.837181 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:44:00.100375 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:44:00.114414 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:59:58.743468 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:59:58.746556 GUI: UIMediumEnumerator: Medium-enumeration finished!
+01:39:05.533031 GUI: UICommon: Handling aboutToQuit request..
+01:39:05.533194 Log rotated - Log started 2025-10-30T05:26:16.590064400Z

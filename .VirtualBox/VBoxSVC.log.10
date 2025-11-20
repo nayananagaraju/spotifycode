@@ -1,0 +1,117 @@
+00:00:00.001718 main     VirtualBox COM Server 7.1.6 r167084 win.amd64 (Jan 21 2025 14:13:52) release log
+00:00:00.001721 main     Log opened 2025-10-28T05:22:30.538473800Z
+00:00:00.001721 main     Build Type: release
+00:00:00.001725 main     OS Product: Windows 11
+00:00:00.001726 main     OS Release: 10.0.26100
+00:00:00.001726 main     OS Service Pack: 
+00:00:00.014723 main     DMI Product Name: 10SRS40N00
+00:00:00.021765 main     DMI Product Version: ThinkCentre M720t
+00:00:00.021769 main     Firmware type: UEFI
+00:00:00.022037 main     Secure Boot: Disabled
+00:00:00.022043 main     Host RAM: 8059MB (7.8GB) total, 5393MB (5.2GB) available
+00:00:00.022047 main     Executable: C:\Program Files\Oracle\VirtualBox\VBoxSVC.exe
+00:00:00.022047 main     Process ID: 5360
+00:00:00.022048 main     Package type: WINDOWS_64BITS_GENERIC
+00:00:00.022049 main     Windows Features:
+00:00:00.022049 main       Core Isolation (Memory Integrity): Not supported
+00:00:00.366009          VirtualBox: object creation starts
+00:00:00.366149          Home directory: 'C:\Users\JAVA-21\.VirtualBox'
+00:00:00.366253          Installed Drivers:
+00:00:00.370822          Loading settings file "C:\Users\JAVA-21\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:00.372172          usbLibGetDevices: Starting USB device enumeration
+00:00:00.378772          usbLibGetDevices: Found 2 USB devices, 0 captured
+00:00:00.488516          netIfIsWireless: CreateFile on '\\.\{BC5D4565-F9A1-4B98-96A2-18DB4C063852}' failed with rcWin=2 (0x2) - ignoring
+00:00:00.491216          HostDnsMonitor: initializing
+00:00:00.494806          HostDnsMonitor: updating information
+00:00:00.494820          HostDnsMonitor: old information
+00:00:00.494821            no server entries
+00:00:00.494821            no domain set
+00:00:00.494821            no search string entries
+00:00:00.494822          HostDnsMonitor: new information
+00:00:00.494822            server 1: 8.8.8.8
+00:00:00.494823            server 2: 8.8.4.4
+00:00:00.494823            no domain set
+00:00:00.494823            no search string entries
+00:00:00.539582          VD: VDInit finished with VINF_SUCCESS
+00:00:00.540317          Platform architecture set to 'x86'
+00:00:00.540680          Loading settings file "C:\Users\JAVA-21\Documents\kali-linux-2024.4-virtualbox-amd64 - Copy\kali-linux-2024.4-virtualbox-amd64\kali-linux-2024.4-virtualbox-amd64.vbox" with version "1.19-windows"
+00:00:00.540856          Platform architecture set to 'x86'
+00:00:00.541327          VirtualBox: object created
+00:00:01.235648          Saving settings file "C:\Users\JAVA-21\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:01.266821          Finished saving settings file "C:\Users\JAVA-21\.VirtualBox\VirtualBox.xml"
+00:00:01.267504          Saving settings file "C:\Users\JAVA-21\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:01.296782          Finished saving settings file "C:\Users\JAVA-21\.VirtualBox\VirtualBox.xml"
+00:00:01.297044          Saving settings file "C:\Users\JAVA-21\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:01.320342          Finished saving settings file "C:\Users\JAVA-21\.VirtualBox\VirtualBox.xml"
+00:00:09.686565          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:09.874085          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is PoweredOff)}, preserve=false aResultDetail=0
+00:00:17.863093          Launched VM: 2822082256 pid: 4000 (0xfa0) frontend: GUI/Qt name: kali-linux-2024.4-virtualbox-amd64
+00:00:17.958976          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:17.975199          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is PoweredOff)}, preserve=false aResultDetail=0
+00:00:25.634804          Platform architecture set to 'x86'
+00:00:25.752239          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:25.755304          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is PoweredOff)}, preserve=false aResultDetail=0
+00:00:26.176212          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={70401eef-c8e9-466b-9660-45cb3e9979e4} aComponent={ExtPackManagerWrap} aText={No extension pack by the name 'Oracle VirtualBox Extension Pack' was found}, preserve=false aResultDetail=0
+00:00:26.228046          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:00:27.158125          netIfIsWireless: CreateFile on '\\.\{BC5D4565-F9A1-4B98-96A2-18DB4C063852}' failed with rcWin=2 (0x2) - ignoring
+00:00:27.508664          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:00:27.515165          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:27.516870          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={The machine is not mutable or saved (state is Starting)}, preserve=false aResultDetail=0
+00:00:27.527298          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Starting)}, preserve=false aResultDetail=0
+00:00:27.625519          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={The machine is not mutable or saved (state is Starting)}, preserve=false aResultDetail=0
+00:00:27.628873          Saving settings file "C:\Users\JAVA-21\Documents\kali-linux-2024.4-virtualbox-amd64 - Copy\kali-linux-2024.4-virtualbox-amd64\kali-linux-2024.4-virtualbox-amd64.vbox" with version "1.19-windows"
+00:00:27.751996          Finished saving settings file "C:\Users\JAVA-21\Documents\kali-linux-2024.4-virtualbox-amd64 - Copy\kali-linux-2024.4-virtualbox-amd64\kali-linux-2024.4-virtualbox-amd64.vbox"
+00:00:27.760571          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:27.763659          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Starting)}, preserve=false aResultDetail=0
+00:00:28.871602          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={7d510820-a678-4730-a862-818dcd3fbed0} aComponent={MediumWrap} aText={Property 'CRYPT/KeyId' does not exist}, preserve=false aResultDetail=0
+00:00:28.872025          HostDnsMonitorProxy::GetDomainName: no domain set
+00:00:28.872060          HostDnsMonitorProxy::GetNameServers:
+00:00:28.872067            name server 1: 8.8.8.8
+00:00:28.872070            name server 2: 8.8.4.4
+00:00:28.872101          HostDnsMonitorProxy::GetSearchStrings:
+00:00:28.872109            no search string entries
+00:00:28.887935          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:00:28.910353          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:28.924972          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Running)}, preserve=false aResultDetail=0
+00:00:31.743418          Saving settings file "C:\Users\JAVA-21\Documents\kali-linux-2024.4-virtualbox-amd64 - Copy\kali-linux-2024.4-virtualbox-amd64\kali-linux-2024.4-virtualbox-amd64.vbox" with version "1.19-windows"
+00:00:31.837840          Finished saving settings file "C:\Users\JAVA-21\Documents\kali-linux-2024.4-virtualbox-amd64 - Copy\kali-linux-2024.4-virtualbox-amd64\kali-linux-2024.4-virtualbox-amd64.vbox"
+00:00:31.842024          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:31.859715          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Running)}, preserve=false aResultDetail=0
+00:00:32.884705          Saving settings file "C:\Users\JAVA-21\Documents\kali-linux-2024.4-virtualbox-amd64 - Copy\kali-linux-2024.4-virtualbox-amd64\kali-linux-2024.4-virtualbox-amd64.vbox" with version "1.19-windows"
+00:00:32.976373          Finished saving settings file "C:\Users\JAVA-21\Documents\kali-linux-2024.4-virtualbox-amd64 - Copy\kali-linux-2024.4-virtualbox-amd64\kali-linux-2024.4-virtualbox-amd64.vbox"
+00:00:32.980656          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:32.986487          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Running)}, preserve=false aResultDetail=0
+00:00:38.934194          Saving settings file "C:\Users\JAVA-21\Documents\kali-linux-2024.4-virtualbox-amd64 - Copy\kali-linux-2024.4-virtualbox-amd64\kali-linux-2024.4-virtualbox-amd64.vbox" with version "1.19-windows"
+00:00:39.058846          Finished saving settings file "C:\Users\JAVA-21\Documents\kali-linux-2024.4-virtualbox-amd64 - Copy\kali-linux-2024.4-virtualbox-amd64\kali-linux-2024.4-virtualbox-amd64.vbox"
+00:00:39.067643          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:39.073101          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Running)}, preserve=false aResultDetail=0
+00:09:30.912979 USBPROXY usbLibGetDevices: Starting USB device enumeration
+00:09:30.918962 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+00:09:32.214703 USBPROXY usbLibGetDevices: Starting USB device enumeration
+00:09:32.219798 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+00:58:14.453599 dns-monitor HostDnsMonitor: updating information
+00:58:14.453708 dns-monitor HostDnsMonitor: unchanged
+01:00:14.635222 USBPROXY usbLibGetDevices: Starting USB device enumeration
+01:00:14.642552 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+01:33:41.348357 dns-monitor HostDnsMonitor: updating information
+01:33:41.348442 dns-monitor HostDnsMonitor: unchanged
+01:43:56.809742          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+01:43:56.818049          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+01:43:56.818341          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Paused)}, preserve=false aResultDetail=0
+01:43:58.156455          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+01:43:58.173603          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+01:43:58.186926          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Stopping)}, preserve=false aResultDetail=0
+01:43:58.221267          Saving settings file "C:\Users\JAVA-21\Documents\kali-linux-2024.4-virtualbox-amd64 - Copy\kali-linux-2024.4-virtualbox-amd64\kali-linux-2024.4-virtualbox-amd64.vbox" with version "1.19-windows"
+01:43:58.247747          Finished saving settings file "C:\Users\JAVA-21\Documents\kali-linux-2024.4-virtualbox-amd64 - Copy\kali-linux-2024.4-virtualbox-amd64\kali-linux-2024.4-virtualbox-amd64.vbox"
+01:43:58.259403          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+01:43:58.278647          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+01:43:58.304462          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is PoweredOff)}, preserve=false aResultDetail=0
+01:43:58.410151          ERROR [COM]: aRC=E_INVALIDARG (0x80070057) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={Properties with TRANSIENT or TRANSRESET flag cannot be set or modified if VM is not running}, preserve=false aResultDetail=0
+01:43:59.279700          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+01:43:59.295934          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is PoweredOff)}, preserve=false aResultDetail=0
+01:44:05.726902 main     VirtualBox: object deletion starts
+01:44:05.727084 main     ERROR [COM]: aRC=VBOX_E_OBJECT_IN_USE (0x80bb000c) aIID={7d510820-a678-4730-a862-818dcd3fbed0} aComponent={MediumWrap} aText={Medium 'C:\Users\JAVA-21\Documents\kali-linux-2024.4-virtualbox-amd64 - Copy\kali-linux-2024.4-virtualbox-amd64\kali-linux-2024.4-virtualbox-amd64.vdi' cannot be closed because it is still attached to 1 virtual machines}, preserve=false aResultDetail=0
+01:44:05.731978 main     HostDnsMonitor: shutting down ...
+01:44:05.732103 main     HostDnsMonitor: shut down
+01:44:05.734599 Watcher  ERROR [COM]: aRC=E_ACCESSDENIED (0x80070005) aIID={d644ad1e-c501-4fc7-9ab6-aa6d763bc540} aComponent={VirtualBoxWrap} aText={The object is not ready}, preserve=false aResultDetail=0
+01:44:05.734830 main     VirtualBox: object deleted
